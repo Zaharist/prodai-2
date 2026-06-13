@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProdAI — Автоматизация маркетинга и продаж для малого бизнеса</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .gradient-overlay {
+            background: linear-gradient(135deg, rgba(30, 58, 138, 0.95) 0%, rgba(59, 130, 246, 0.92) 100%);
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900">
+
+    <nav class="fixed w-full z-50 bg-white shadow-md">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="text-2xl font-bold text-blue-900">
+                    ProdAI
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#services" class="text-gray-700 hover:text-blue-600 font-medium transition">Услуги</a>
+                    <a href="#advantages" class="text-gray-700 hover:text-blue-600 font-medium transition">Преимущества</a>
+                    <a href="#pricing" class="text-gray-700 hover:text-blue-600 font-medium transition">Цены</a>
+                    <a href="#portfolio" class="text-gray-700 hover:text-blue-600 font-medium transition">Портфолио</a>
+                    <a href="#team" class="text-gray-700 hover:text-blue-600 font-medium transition">Команда</a>
+                    <a href="#reviews" class="text-gray-700 hover:text-blue-600 font-medium transition">Отзывы</a>
+                    <a href="#contacts" class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700 transition font-semibold">Связаться</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section style="background-image:url('https://images.unsplash.com/photo-1551434678-e076c223a692?w=1600');background-size:cover;background-position:center;background-attachment:fixed;" class="min-h-screen flex items-center">
+        <div class="gradient-overlay w-full py-32">
+            <div class="container mx-auto px-6 text-center text-white">
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight" data-aos="fade-up">
+                    Забудьте про проблемы с маркетингом и продажами
+                </h1>
+                <p class="text-xl md:text-2xl mb-10 max-w-4xl mx-auto text-blue-50 font-medium" data-aos="fade-up" data-aos-delay="100">
+                    Автоматизированные системы, которые приводят клиентов и закрывают сделки, пока вы занимаетесь бизнесом. Никаких отмазок, никакой возни — только результат на вашем счёте
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center" data-aos="fade-up" data-aos-delay="200">
+                    <a href="#contacts" class="bg-white text-blue-900 px-10 py-4 rounded-lg text-lg font-bold hover:bg-blue-50 transition shadow-xl">
+                        Получить консультацию
+                    </a>
+                    <a href="#services" class="border-2 border-white text-white px-10 py-4 rounded-lg text-lg font-bold hover:bg-white hover:text-blue-900 transition">
+                        Наши решения
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" style="background-image:url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1600');background-size:cover;background-position:center;background-attachment:fixed;" data-aos="fade-up">
+        <div style="background:rgba(255,255,255,0.95);padding:96px 0;">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-bold text-blue-900 mb-4">Наши услуги</h2>
+                    <p class="text-xl text-gray-600 max-w-2xl mx-auto">Комплексные решения для автоматизации вашего бизнеса</p>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition" data-aos="fade-up" data-aos-delay="100">
+                        <div class="w-16 h-16 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                            <i data-lucide="trending-up" class="text-blue-600 w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4">Автоматизация маркетинга</h3>
+                        <p class="text-gray-600 leading-relaxed">Настройка воронок продаж, email-рассылок, чат-ботов и таргетированной рекламы. Клиенты приходят сами, система работает 24/7</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition" data-aos="fade-up" data-aos-delay="200">
+                        <div class="w-16 h-16 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                            <i data-lucide="phone" class="text-blue-600 w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4">Автоматизация продаж</h3>
+                        <p class="text-gray-600 leading-relaxed">CRM-системы, автодозвон, скрипты продаж, интеграция с мессенджерами. Ваш отдел продаж работает как часы без контроля</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition" data-aos="fade-up" data-aos-delay="300">
+                        <div class="w-16 h-16 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                            <i data-lucide="briefcase" class="text-blue-600 w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4">Аналитика и отчётность</h3>
+                        <p class="text-gray-600 leading-relaxed">Дашборды в реальном времени, прогнозирование продаж, анализ эффективности. Видите всю картину бизнеса одним взглядом</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition" data-aos="fade-up" data-aos-delay="100">
+                        <div class="w-16 h-16 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                            <i data-lucide="zap" class="text-blue-600 w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4">Интеграция систем</h3>
+                        <p class="text-gray-600 leading-relaxed">Связываем все ваши сервисы в единую экосистему. Данные синхронизируются автоматически, ошибки исключены</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition" data-aos="fade-up" data-aos-delay="200">
+                        <div class="w-16 h-16 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                            <i data-lucide="users" class="text-blue-600 w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4">Обучение команды</h3>
+                        <p class="text-gray-600 leading-relaxed">Внедряем системы и обучаем ваших сотрудников работать с ними. Полное сопровождение на всех этапах</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-2xl transition" data-aos="fade-up" data-aos-delay="300">
+                        <div class="w-16 h-16 bg-blue-100 rounded-lg flex items-center justify-center mb-6">
+                            <i data-lucide="shield" class="text-blue-600 w-8 h-8"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4">Техподдержка</h3>
+                        <p class="text-gray-600 leading-relaxed">Круглосуточная поддержка, мониторинг систем, обновления и улучшения. Ваш бизнес под надёжной защитой</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="advantages" style="background-image:url('https://images.unsplash.com/photo-1553877522-43269d4ea984?w=1600');background-size:cover;background-position:center;background-attachment:fixed;" data-aos="fade-up">
+        <div style="background:rgba(30, 58, 138, 0.94);padding:96px 0;">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">Почему выбирают ProdAI</h2>
+                    <p class="text-xl text-blue-100 max-w-2xl mx-auto">Мы делаем так, чтобы ваш бизнес работал на автопилоте</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+                        <div class="w-20 h-20 bg-blue-500 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i data-lucide="clock" class="text-white w-10 h-10"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-4">Экономия времени</h3>
+                        <p class="text-blue-100 leading-relaxed">Автоматизация рутинных задач освобождает до 70% времени вашей команды для стратегических задач</p>
+                    </div>
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+                        <div class="w-20 h-20 bg-blue-500 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i data-lucide="award" class="text-white w-10 h-10"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-4">Рост прибыли</h3>
+                        <p class="text-blue-100 leading-relaxed">Наши клиенты увеличивают конверсию в продажи в среднем на 40% за первые 3 месяца работы системы</p>
+                    </div>
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+                        <div class="w-20 h-20 bg-blue-500 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i data-lucide="check-circle" class="text-white w-10 h-10"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-4">Прозрачность</h3>
+                        <p class="text-blue-100 leading-relaxed">Полный контроль всех процессов в режиме реального времени. Никаких чёрных ящиков и отмазок</p>
+                    </div>
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+                        <div class="w-20 h-20 bg-blue-500 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i data-lucide="heart" class="text-white w-10 h-10"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-4">Индивидуальный подход</h3>
+                        <p class="text-blue-100 leading-relaxed">Каждое решение разрабатывается под специфику вашего бизнеса, а не шаблонные коробочные продукты</p>
+                    </div>
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+                        <div class="w-20 h-20 bg-blue-500 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i data-lucide="zap" class="text-white w-10 h-10"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-4">Быстрый старт</h3>
+                        <p class="text-blue-100 leading-relaxed">Запуск первых автоматизированных процессов уже через 2 недели после начала работы с нами</p>
+                    </div>
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+                        <div class="w-20 h-20 bg-blue-500 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i data-lucide="crown" class="text-white w-10 h-10"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-4">Экспертиза</h3>
+                        <p class="text-blue-100 leading-relaxed">Более 50 успешных проектов автоматизации для малого и среднего бизнеса в различных отраслях</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" style="background-image:url('https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1600');background-size:cover;background-position:center;background-attachment:fixed;" data-aos="fade-up">
+        <div style="background:rgba(255,255,255,0.96);padding:96px 0;">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-bold text-blue-900 mb-4">Тарифы</h2>
+                    <p class="text-xl text-gray-600 max-w-2xl mx-auto">Выберите оптимальный пакет для вашего бизнеса</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                    <div class="bg-white p-8 rounded-xl shadow-lg border-2 border-gray-200 hover:border-blue-500 transition" data-aos="fade-up" data-aos-delay="100">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Стартовый</h3>
+                        <div class="text-4xl font-bold text-blue-600 mb-6">от 150 000₽</div>
+                        <ul class="space-y-4 mb-8">
+                            <li class="flex items-start">
+                                <i data-lucide="check-circle" class="text-green-500 w-6 h-6 mr-3 flex-shrink-0 mt-1"></i>
+                                <span class="text-gray-700">Базовая настройка CRM</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-lucide="check-circle" class="text-green-500 w-6 h-6 mr-3 flex-shrink-0 mt-1"></i>
+                                <span class="text-gray-700">Автоворонка продаж</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-lucide="check-circle" class="text-green-500 w-6 h-6 mr-3 flex-shrink-0 mt-1"></i>
+                                <span class="text-gray-700">Интеграция с 2 сервисами</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-lucide="check-circle" class="text-green-500 w-6 h-6 mr-3 flex-shrink-0 mt-1"></i>
+                                <span class="text-gray-700">Обучение команды</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-lucide="check-circle" class="text-green-500 w-6 h-6 mr-3 flex-shrink-0 mt-1"></i>
+                                <span class="text-gray-700">Поддержка 1 месяц</span>
+                            </li>
+                        </ul>
+                        <a href="#contacts" class="block w-full text-center bg-gray-100 text-blue-900 px-6 py-3 rounded-lg font-semibold hover:bg-gray-200 transition">Выбрать</a>
+                    </div>
+                    <div class="bg-blue-900 p-8 rounded-xl shadow-2xl border-4 border-blue-600 transform md:scale-105" data-aos="fade-up" data-aos-delay="200">
+                        <div class="bg-blue-600 text-white text-sm font-bold px-4 py-1 rounded-full inline-block mb-4">Популярный</div>
+                        <h3 class="text-2xl font-bold text-white mb-2">Профессиональный</h3>
+                        <div class="text-4xl font-bold text-white mb-6">от 350 000₽</div>
+                        <ul class="space-y-4 mb-8">
+                            <li class="flex items-start">
+                                <i data-lucide="check-circle" class="text-blue-300 w-6 h-6 mr-3 flex-shrink-0 mt-1"></i>
+                                <span class="text-blue-50">Полная настройка CRM</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-lucide="check-circle" class="text-blue-300 w-6 h-6 mr-3 flex-shrink-0 mt-1"></i>
+                                <span class="text-blue-50">Автоматизация маркетинга</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-lucide="check-circle" class="text-blue-300 w-6 h-6 mr-3 flex-shrink-0 mt-1"></i>
+                                <span class="text-blue-50">Интеграция с 5 сервисами</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-lucide="check-circle" class="text-blue-300 w-6 h-6 mr-3 flex-shrink-0 mt-1"></i>
+                                <span class="text-blue-50">Дашборды аналитики</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-lucide="check-circle" class="text-blue-300 w-6 h-6 mr-3 flex-shrink-0 mt-1"></i>
+                                <span class="text-blue-50">Чат-боты для мессенджеров</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-lucide="check-circle" class="text-blue-300 w-6 h-6 mr-3 flex-shrink-0 mt-1"></i>
+                                <span class="text-blue-50">Поддержка 3 месяца</span>
+                            </li>
+                        </ul>
+                        <a href="#contacts" class="block w-full text-center bg-white text-blue-900 px-6 py-3 rounded-lg font-semibold hover:bg-blue-50 transition">Выбрать</a>
+                    </div>
+                    <div class="bg-white p-8 rounded-xl shadow-lg border-2 border-gray-200 hover:border-blue-500 transition" data-aos="fade-up" data-aos-delay="300">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Максимальный</h3>
+                        <div class="text-4xl font-bold text-blue-600 mb-6">от 700 000₽</div>
+                        <ul class="space-y-4 mb-8">
+                            <li class="flex items-start">
+                                <i data-lucide="check-circle" class="text-green-500 w-6 h-6 mr-3 flex-shrink-0 mt-1"></i>
+                                <span class="text-gray-700">Всё из Профессионального</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-lucide="check-circle" class="text-green-500 w-6 h-6 mr-3 flex-shrink-0 mt-1"></i>
+                                <span class="text-gray-700">Неограниченные интеграции</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-lucide="check-circle" class="text-green-500 w-6 h-6 mr-3 flex-shrink-0 mt-1"></i>
+                                <span class="text-gray-700">AI-помощник продаж</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-lucide="check-circle" class="text-green-500 w-6 h-6 mr-3 flex-shrink-0 mt-1"></i>
+                                <span class="text-gray-700">Прогнозная аналитика</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-lucide="check-circle" class="text-green-500 w-6 h-6 mr-3 flex-shrink-0 mt-1"></i>
+                                <span class="text-gray-700">Индивидуальные доработки</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-lucide="check-circle" class="text-green-500 w-6 h-6 mr-3 flex-shrink-0 mt-1"></i>
+                                <span class="text-gray-700">Поддержка 12 месяцев</span>
+                            </li>
+                        </ul>
+                        <a href="#contacts" class="block w-full text-center bg-gray-100 text-blue-900 px-6 py-3 rounded-lg font-semibold hover:bg-gray-200 transition">Выбрать</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" style="background-image:url('https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=1600');background-size:cover;background-position:center;background-attachment:fixed;" data-aos="fade-up">
+        <div style="background:rgba(255,255,255,0.94);padding:96px 0;">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-bold text-blue-900 mb-4">Портфолио</h2>
+                    <p class="text-xl text-gray-600 max-w-2xl mx-auto">Реальные результаты наших клиентов</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition" data-aos="fade-up" data-aos-delay="100">
+                        <div class="h-48 bg-gradient-to-br from-blue-500 to-blue-700 flex items-center justify-center">
+                            <i data-lucide="laptop" class="text-white w-20 h-20"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">IT-компания «ТехноСофт»</h3>
+                            <p class="text-gray-600 mb-4">Автоматизация лидогенерации и CRM</p>
+                            <div class="text-blue-600 font-semibold mb-2">Результат: +65% конверсия в продажи</div>
+                            <p class="text-gray-500 text-sm">Запустили автоматические воронки продаж, интегрировали AmoCRM с рекламными кабинетами</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition" data-aos="fade-up" data-aos-delay="200">
+                        <div class="h-48 bg-gradient-to-br from-blue-600 to-blue-800 flex items-center justify-center">
+                            <i data-lucide="utensils" class="text-white w-20 h-20"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Сеть кафе «Вкусно&Точка»</h3>
+                            <p class="text-gray-600 mb-4">Автоматизация маркетинга и доставки</p>
+                            <div class="text-blue-600 font-semibold mb-2">Результат: +120% онлайн-заказов</div>
+                            <p class="text-gray-500 text-sm">Внедрили чат-бота для приёма заказов, email-рассылки и программу лояльности</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-2xl transition" data-aos="fade-up" data-aos-delay="300">
+                        <div class="h-48 bg-gradient-to-br from-blue-700 to-blue-900 flex items-center justify-center">
+                            <i data-lucide="home" class="text-white w-20 h-20"></i>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Агентство недвижимости</h3>
+                            <p class="text-gray-600 mb-4">Комплексная автоматизация отдела продаж</p>
+                            <div class="text-blue-600 font-semibold mb-2">Результат: -50% время на сделку</div>
+                            <p class="text-gray-500 text-sm">Настроили автоматическое распределение лидов, скрипты звонков и аналитику</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="team" style="background-image:url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1600');background-size:cover;background-position:center;background-attachment:fixed;" data-aos="fade-up">
+        <div style="background:rgba(30, 58, 138, 0.93);padding:96px 0;">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">Наша команда</h2>
+                    <p class="text-xl text-blue-100 max-w-2xl mx-auto">Профессионалы с опытом более 7 лет в автоматизации бизнеса</p>
+                </div>
+                <div class="grid md:grid-cols-4 gap-8 max-w-5xl mx-auto">
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+                        <div class="w-32 h-32 bg-blue-500 rounded-full mx-auto mb-4 flex items-center justify-center">
+                            <i data-lucide="user" class="text-white w-16 h-16"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">Алексей Морозов</h3>
+                        <p class="text-blue-200">CEO, эксперт по автоматизации</p>
+                    </div>
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+                        <div class="w-32 h-32 bg-blue-500 rounded-full mx-auto mb-4 flex items-center justify-center">
+                            <i data-lucide="user" class="text-white w-16 h-16"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">Елена Соколова</h3>
+                        <p class="text-blue-200">CTO, архитектор систем</p>
+                    </div>
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="300">
+                        <div class="w-32 h-32 bg-blue-500 rounded-full mx-auto mb-4 flex items-center justify-center">
+                            <i data-lucide="user" class="text-white w-16 h-16"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">Дмитрий Волков</h3>
+                        <p class="text-blue-200">Lead маркетолог</p>
+                    </div>
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="400">
+                        <div class="w-32 h-32 bg-blue-500 rounded-full mx-auto mb-4 flex items-center justify-center">
+                            <i data-lucide="user" class="text-white w-16 h-16"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">Мария Петрова</h3>
+                        <p class="text-blue-200">Аналитик данных</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" style="background-image:url('https://images.unsplash.com/photo-1556761175-b413da4baf72?w=1600');background-size:cover;background-position:center;background-attachment:fixed;" data-aos="fade-up">
+        <div style="background:rgba(255,255,255,0.95);padding:96px 0;">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-bold text-blue-900 mb-4">Отзывы клиентов</h2>
+                    <p class="text-xl text-gray-600 max-w-2xl mx-auto">Что говорят о нас предприниматели</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-white p-8 rounded-xl shadow-lg" data-aos="fade-up" data-aos-delay="100">
+                        <div class="flex items-center mb-6">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200" alt="Михаил Кузнецов" class="w-16 h-16 rounded-full object-cover mr-4">
+                            <div>
+                                <div class="font-bold text-gray-900">Михаил Кузнецов</div>
+                                <div class="text-gray-600 text-sm">Директор, IT-компания</div>
+                            </div>
+                        </div>
+                        <div class="flex mb-4">
+                            <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                        </div>
+                        <p class="text-gray-700 leading-relaxed">Раньше тратил по 3 часа в день на контроль отдела продаж. После внедрения системы от ProdAI всё работает само — вижу все показатели в дашборде. Продажи выросли на 40% за 2 месяца. Рекомендую!</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-xl shadow-lg" data-aos="fade-up" data-aos-delay="200">
+                        <div class="flex items-center mb-6">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200" alt="Анна Соловьева" class="w-16 h-16 rounded-full object-cover mr-4">
+                            <div>
+                                <div class="font-bold text-gray-900">Анна Соловьева</div>
+                                <div class="text-gray-600 text-sm">Владелец сети кафе</div>
+                            </div>
+                        </div>
+                        <div class="flex mb-4">
+                            <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                        </div>
+                        <p class="text-gray-700 leading-relaxed">Внедрили чат-бота для приёма заказов и автоматические рассылки постоянным клиентам. Количество онлайн-заказов удвоилось! Ребята работают чётко, всё объяснили и настроили под ключ. Очень довольна результатом.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-xl shadow-lg" data-aos="fade-up" data-aos-delay="300">
+                        <div class="flex items-center mb-6">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200" alt="Сергей Романов" class="w-16 h-16 rounded-full object-cover mr-4">
+                            <div>
+                                <div class="font-bold text-gray-900">Сергей Романов</div>
+                                <div class="text-gray-600 text-sm">Основатель агентства недвижимости</div>
+                            </div>
+                        </div>
+                        <div class="flex mb-4">
+                            <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-current"></i>
+                        </div>
+                        <p class="text-gray-700 leading-relaxed">Забыл про проблемы с потерянными лидами и отмазками менеджеров. CRM автоматически распределяет заявки, напоминает о звонках, фиксирует всё. Время на закрытие сделки сократилось вдвое. Это именно то, что нужно!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacts" style="background-image:url('https://images.unsplash.com/photo-1423666639041-f56000c27a9a?w=1600');background-size:cover;background-position:center;background-attachment:fixed;" data-aos="fade-up">
+        <div style="background:rgba(30, 58, 138, 0.94);padding:96px 0;">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">Свяжитесь с нами</h2>
+                    <p class="text-xl text-blue-100 max-w-2xl mx-auto">Получите бесплатную консультацию по автоматизации вашего бизнеса</p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-12 max-w-5xl mx-auto">
+                    <div>
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 bg-blue-500 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                                    <i data-lucide="phone" class="text-white w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <div class="text-blue-200 text-sm mb-1">Телефон</div>
+                                    <a href="tel:+77073697167" class="text-white text-xl font-semibold hover:text-blue-300 transition">+7 707 369 71 67</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 bg-blue-500 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                                    <i data-lucide="mail" class="text-white w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <div class="text-blue-200 text-sm mb-1">Email</div>
+                                    <a href="mailto:info@prodai.kz" class="text-white text-xl font-semibold hover:text-blue-300 transition">info@prodai.kz</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 bg-blue-500 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                                    <i data-lucide="clock" class="text-white w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <div class="text-blue-200 text-sm mb-1">Режим работы</div>
+                                    <div class="text-white text-xl font-semibold">Пн-Пт: 9:00 - 18:00</div>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 bg-blue-500 rounded-lg flex items-center justify-center mr-4 flex-shrink-0">
+                                    <i data-lucide="map-pin" class="text-white w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <div class="text-blue-200 text-sm mb-1">Локация</div>
+                                    <div class="text-white text-xl font-semibold">Алматы, Казахстан</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div>
+                        <form class="bg-white rounded-xl p-8 shadow-2xl">
+                            <div class="mb-6">
+                                <label class="block text-gray-700 font-semibold mb-2">Ваше имя</label>
+                                <input type="text" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-blue-500 focus:outline-none transition" placeholder="Иван Иванов">
+                            </div>
+                            <div class="mb-6">
+                                <label class="block text-gray-700 font-semibold mb-2">Телефон</label>
+                                <input type="tel" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-blue-500 focus:outline-none transition" placeholder="+7 (___) ___-__-__">
+                            </div>
+                            <div class="mb-6">
+                                <label class="block text-gray-700 font-semibold mb-2">Email</label>
+                                <input type="email" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-blue-500 focus:outline-none transition" placeholder="email@example.com">
+                            </div>
+                            <div class="mb-6">
+                                <label class="block text-gray-700 font-semibold mb-2">Сообщение</label>
+                                <textarea rows="4" class="w-full px-4 py-3 border-2 border-gray-200 rounded-lg focus:border-blue-500 focus:outline-none transition resize-none" placeholder="Расскажите о вашем бизнесе и задачах"></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-blue-600 text-white py-4 rounded-lg font-bold text-lg hover:bg-blue-700 transition shadow-lg">
+                                Отправить заявку
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="text-2xl font-bold mb-4">ProdAI</div>
+                    <p class="text-gray-400">Автоматизация бизнеса для роста и масштабирования</p>
+                </div>
+                <div>
+                    <h3 class="font-bold mb-4">Услуги</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#services" class="hover:text-white transition">Маркетинг</a></li>
+                        <li><a href="#services" class="hover:text-white transition">Продажи</a></li>
+                        <li><a href="#services" class="hover:text-white transition">Аналитика</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold mb-4">Компания</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#team" class="hover:text-white transition">О нас</a></li>
+                        <li><a href="#portfolio" class="hover:text-white transition">Портфолио</a></li>
+                        <li><a href="#reviews" class="hover:text-white transition">Отзывы</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold mb-4">Контакты</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>+7 707 369 71 67</li>
+                        <li>info@prodai.kz</li>
+                        <li>Алматы, Казахстан</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 ProdAI. Все права защищены</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script>AOS.init({ duration: 900, once: true, easing: 'ease-out-cubic' }); lucide.createIcons();</script>
+
+<div id="lang-sw" style="position:fixed;top:80px;right:20px;z-index:9999;display:flex;gap:4px;background:rgba(0,0,0,0.55);padding:6px 8px;border-radius:8px;"><button onclick="setLang('ru')" id="btn-ru" style="padding:4px 10px;border-radius:4px;border:none;background:#fff;color:#000;cursor:pointer;font-weight:700;font-size:12px;">RU</button><button onclick="setLang('kz')" id="btn-kz" style="padding:4px 10px;border-radius:4px;border:none;background:transparent;color:#fff;cursor:pointer;font-weight:700;font-size:12px;">KZ</button></div>
+<script>
+const _KZ={"Мария Петрова": "Мария Петрова", "Экспертиза": "Сараттылық", "Индивидуальный подход": "Жеке тәсіл", "Михаил Кузнецов": "Михаил Кузнецов", "Почему выбирают ProdAI": "Неге ProdAI-ды таңдайды", "Выбрать": "Таңдау", "Контакты": "Контактілер", "Техподдержка": "Техникалық қолдау", "Автоматизация маркетинга": "Маркетингтің автоматтандырылуы", "Базовая настройка CRM": "CRM-нің негіздік реттелуі", "Пн-Пт: 9:00 - 18:00": "Дс-Жм: 9:00 - 18:00", "Ваше имя": "Сіздің атыңыз", "Владелец сети кафе": "Кафе желісінің иесі", "Директор, IT-компания": "Директор, IT-компания", "Что говорят о нас предприниматели": "Кәсіпкерлер біз туралы не айтады", "Команда": "Команда", "Елена Соколова": "Елена Соколова", "Сергей Романов": "Сергей Романов", "Автоворонка продаж": "Сатыс автоворонкасы", "Профессиональный": "Кәсіби", "Автоматизация бизнеса для роста и масштабирования": "Өсу және масштабтау үшін бизнесті автоматтандыру", "Индивидуальные доработки": "Жеке өндіктер", "Внедряем системы и обучаем ваших сотрудников работать с ними. Полное сопровождение на всех этапах": "Біз жүйелерді енгіземіз және сіздің қызметкерлеріңізге олармен жұмыс істеуді үйретеміз. Барлық сатыларда толық ынамдастыру", "Максимальный": "Максимальды", "Полная настройка CRM": "CRM-нің толық реттелуі", "Отзывы клиентов": "Клиенттердің пікірлері", "Агентство недвижимости": "Тіндеу агенттігі", "Портфолио": "Портфолио", "Режим работы": "Жұмыс режимі", "Маркетинг": "Маркетинг", "Профессионалы с опытом более 7 лет в автоматизации бизнеса": "7 жылдан астам тәжірибесі бар бизнесті автоматтандыру сараттары", "от 350 000₽": "350 000₽ бастап", "Запустили автоматические воронки продаж, интегрировали AmoCRM с рекламными кабинетами": "Автоматты сатыс воронкаларын іске қосты, AmoCRM-ді рекламалық кабинеттермен интеграциялады", "от 700 000₽": "700 000₽ бастап", "info@prodai.kz": "info@prodai.kz", "CEO, эксперт по автоматизации": "Бас директор, автоматтандыру сараттығы", "Локация": "Орналасқан жері", "Запуск первых автоматизированных процессов уже через 2 недели после начала работы с нами": "Бізбен жұмысты бастағаннан 2 аптадан кейін бірінші автоматтандырылған процестерді іске қосу", "Поддержка 12 месяцев": "12 ай қолдау", "Неограниченные интеграции": "Шексіз интеграциялар", "Интеграция с 2 сервисами": "2 қызметпен интеграция", "Цены": "Баға", "CRM-системы, автодозвон, скрипты продаж, интеграция с мессенджерами. Ваш отдел продаж работает как часы без контроля": "CRM-жүйелері, автотелефон, сатыс скрипттері, мессенджерлермен интеграция. Сіздің сатыс бөлімі бақылаусыз сағат сияқты жұмыс істейді", "Связаться": "Байланысу", "Прогнозная аналитика": "Болжамды аналитика", "Настроили автоматическое распределение лидов, скрипты звонков и аналитику": "Автоматты лид таралуын, қоңырау скрипттерін және аналитиканы реттеді", "Автоматизация лидогенерации и CRM": "Лид генерациясы және CRM автоматтандырылуы", "Комплексная автоматизация отдела продаж": "Сатыс бөлімінің кешенді автоматтандырылуы", "Аналитика": "Аналитика", "Компания": "Компания", "Алматы, Казахстан": "Алматы, Қазақстан", "Быстрый старт": "Жылдам іске қосу", "&copy; 2024 ProdAI. Все права защищены": "&copy; 2024 ProdAI. Барлық құқықтар қорғалған", "О нас": "Біз туралы", "Тарифы": "Тарифтер", "ProdAI": "ProdAI", "Результат: +120% онлайн-заказов": "Нәтиже: +120% онлайн-тапсырыс", "Отзывы": "Пікірлер", "Услуги": "Қызметтер", "Аналитика и отчётность": "Аналитика және есептілік", "Основатель агентства недвижимости": "Тіндеу агенттігінің негіздегені", "Чат-боты для мессенджеров": "Мессенджерлер үшін чат-ботттар", "Связываем все ваши сервисы в единую экосистему. Данные синхронизируются автоматически, ошибки исключены": "Сіздің барлық қызметтерін бір экожүйеде байланыстырамыз. Деректер автоматты түрде синхрондалады, қателіктер болмайды", "Наши услуги": "Біздің қызметтер", "Поддержка 3 месяца": "3 ай қолдау", "Результат: -50% время на сделку": "Нәтиже: -50% сделкаға кетті", "Продажи": "Сатыс", "Получите бесплатную консультацию по автоматизации вашего бизнеса": "Өз бизнесіңіздің автоматтандырылуы бойынша тегін консультация алыңыз", "Телефон": "Телефон", "Комплексные решения для автоматизации вашего бизнеса": "Өз бизнесіңіздің автоматтандырылуы үшін кешенді шешімдер", "Полный контроль всех процессов в режиме реального времени. Никаких чёрных ящиков и отмазок": "Барлық процестердің нақты уақыт режимінде толық бақылауы. Қара қоршындар және сылтамалары жоқ", "Дашборды аналитики": "Аналитика панельдері", "Преимущества": "Артықшылықтар", "Более 50 успешных проектов автоматизации для малого и среднего бизнеса в различных отраслях": "Әртүрлі салалардағы шағын және орта бизнес үшін 50-тен астам сәтті автоматтандыру жобалары", "Автоматизация рутинных задач освобождает до 70% времени вашей команды для стратегических задач": "Рутинды тапсырмаларды автоматтандыру сіздің командасының уақытының 70% дейін стратегиялық тапсырмалар үшін босатады", "Круглосуточная поддержка, мониторинг систем, обновления и улучшения. Ваш бизнес под надёжной защитой": "Сәуліберілік қолдау, жүйелерді бақылау, жаңартулар және жақсартулар. Сіздің бизнес сенімді қорғалған", "Сообщение": "Хабарлама", "IT-компания «ТехноСофт»": "IT-компания «ТехноСофт»", "Анна Соловьева": "Анна Соловьева", "Каждое решение разрабатывается под специфику вашего бизнеса, а не шаблонные коробочные продукты": "Әрбір шешім сіздің бизнесінің ерекшелігіне сәйкес әзірленеді, ішінара қалыпты ыдыс өнімдері емес"};
+function setLang(l){
+  if(l==="kz"){
+    document.querySelectorAll("*").forEach(el=>{
+      if(!el.children.length&&el.textContent.trim()){
+        const ru=el.textContent.trim();
+        if(_KZ[ru]){el.dataset.ru=ru;el.textContent=_KZ[ru];}
+      }
+    });
+  } else {
+    document.querySelectorAll("[data-ru]").forEach(el=>{
+      el.textContent=el.dataset.ru;
+    });
+  }
+  document.getElementById("btn-ru").style.cssText=
+    l==="ru"?"padding:4px 10px;border-radius:4px;border:none;background:#fff;color:#000;cursor:pointer;font-weight:700;font-size:12px;"
+           :"padding:4px 10px;border-radius:4px;border:none;background:transparent;color:#fff;cursor:pointer;font-weight:700;font-size:12px;";
+  document.getElementById("btn-kz").style.cssText=
+    l==="kz"?"padding:4px 10px;border-radius:4px;border:none;background:#fff;color:#000;cursor:pointer;font-weight:700;font-size:12px;"
+           :"padding:4px 10px;border-radius:4px;border:none;background:transparent;color:#fff;cursor:pointer;font-weight:700;font-size:12px;";
+  localStorage.setItem("site_lang",l);
+}
+window.addEventListener("load",()=>{
+  const s=localStorage.getItem("site_lang");
+  if(s)setLang(s);
+});
+</script>
+</body>
+</html>
